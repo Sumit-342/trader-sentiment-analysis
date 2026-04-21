@@ -49,27 +49,30 @@ The goal is to understand whether traders perform differently during various mar
 
 ---
 
+
+
 ## Project Structure
 
 ```text
 trader-sentiment-analysis/
 │
 ├── data/
-│   ├── raw/           # Original datasets
-│   └── processed/     # Cleaned and merged data
+│   ├── raw/
+│   └── processed/
 │
 ├── notebooks/
 │   └── trader_sentiment_analysis.ipynb
 │
-├── outputs/           # Visualizations and reports
-├── src/               # Processing scripts
+├── outputs/
 ├── requirements.txt
 └── README.md
+```
+
 
 How to Run
 1. Clone the Repository
 
-git clone [https://github.com/Sumit-342/trader-sentiment-analysis.git](https://github.com/Sumit-342/trader-sentiment-analysis.git)
+git clone https://github.com/Sumit-342/trader-sentiment-analysis.git
 cd trader-sentiment-analysis
 2. Set Up Environment
 
