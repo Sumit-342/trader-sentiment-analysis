@@ -69,36 +69,62 @@ trader-sentiment-analysis/
 ```
 
 
-How to Run
-1. Clone the Repository
+## How to Run
 
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/Sumit-342/trader-sentiment-analysis.git
 cd trader-sentiment-analysis
-2. Set Up Environment
+```
 
-Windows:
+---
 
+### 2. Set Up Virtual Environment
 
+#### Windows
+
+```bash
 python -m venv venv
 venv\Scripts\activate
+```
 
-Mac/Linux:
+#### Mac/Linux
 
-
+```bash
 python -m venv venv
 source venv/bin/activate
+```
 
-3. Install Dependencies
+---
 
+### 3. Install Dependencies
+
+```bash
 pip install -r requirements.txt
-4. Run the Analysis
+```
 
+---
+
+### 4. Run the Analysis
+
+```bash
 jupyter notebook
-Technologies Used
-Python: Primary programming language.
+```
 
-Pandas & NumPy: Data manipulation and numerical analysis.
+---
 
-Matplotlib & Seaborn: Data visualization.
+## Technologies Used
 
-Author: Sumit Singh
+- **Python** — Primary programming language  
+- **Pandas** — Data manipulation  
+- **NumPy** — Numerical analysis  
+- **Matplotlib** — Data visualization  
+- **Seaborn** — Statistical visualization  
+- **Jupyter Notebook** — Interactive analysis environment  
+
+---
+
+## Author
+
+**Sumit Singh**
